@@ -1,2 +1,2 @@
 # git-github
-this is for only titorial purpose
+this is for only tutorial purpose
